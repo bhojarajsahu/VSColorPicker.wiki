@@ -11,3 +11,5 @@ If you would like to give any feedback, you are always welcome. Please send your
 www.lazzycoder.com
 
 Send your feedback to support@lazzycoder.com
+
+App Download: https://marketplace.visualstudio.com/items?itemName=BhojarajSahu.VSColorPicker
